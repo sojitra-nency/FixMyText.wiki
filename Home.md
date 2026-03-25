@@ -202,3 +202,5 @@ Uses Pytest + pytest-asyncio + HTTPX async test client.
 | [[Billing & Payments]] | Razorpay integration, passes, credits, Pro subscription |
 | [[Gamification]] | XP, streaks, achievements, quests, spin, referrals |
 | [[Desktop Strategy]] | Electron, VS Code extension, browser extension roadmap |
+| [[Desktop & Multi‐Platform Strategy]] | Electron, VS Code extension, browser extension Implementation Plan |
+| [[Razorpay Implementation & Setup Guided]] | Razorpay Implementation & Setup Guided |
